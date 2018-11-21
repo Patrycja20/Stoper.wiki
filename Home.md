@@ -10,8 +10,8 @@ Po kliknięciu przycisku `Start` lub klawisza na klawiaturze o nazwie `Spacja` z
 ***
 
 ### Notatki
-`setInterval(function, time)' - funkcja interwałowa, która wykonuje funkcję przekazaną w parametrze nr 1 cyklicznie, co jakiś czas - 'time'
+`setInterval(function, time)` - funkcja interwałowa, która wykonuje funkcję przekazaną w parametrze nr 1 cyklicznie, co jakiś czas - `time`
 
-'clearInterval(name)' - funkcja zatrzymująca interwał z jednym parametrem - zmienną pod, którą podstawiona została funkcja 'setInterval'
+`clearInterval(name)` - funkcja zatrzymująca interwał z jednym parametrem - zmienną pod którą, podstawiona została funkcja `setInterval`
 
-'event.keyText' - odczytanie nazwy klawisza z eventu np. onKeyDown
+`event.keyText` - odczytanie nazwy klawisza z eventu np. `onKeyDown`
